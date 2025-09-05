@@ -11,7 +11,7 @@ image_metadata:
 learning_resource_types: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 resourcetype: Video
-title: Yet another resource
+title: Yet another resources
 uid: e95f0b10-6f3b-4084-bc70-b47ff5aff42a
 video_files:
   archive_url: ''
